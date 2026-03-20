@@ -38,7 +38,6 @@
       overflow-x: hidden;
     }
 
-    /* Animated background */
     .bg-animation {
       position: fixed;
       top: 0; left: 0; width: 100%; height: 100%;
@@ -67,7 +66,6 @@
       padding: 20px 16px;
     }
 
-    /* Header */
     .header {
       text-align: center;
       padding: 30px 20px;
@@ -91,17 +89,9 @@
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .header p {
-      color: var(--text-dim);
-      font-size: 0.95rem;
-    }
-    .header .norm {
-      margin-top: 6px;
-      font-size: 0.8rem;
-      color: #64748b;
-    }
+    .header p { color: var(--text-dim); font-size: 0.95rem; }
+    .header .norm { margin-top: 6px; font-size: 0.8rem; color: #64748b; }
 
-    /* Score bar */
     .score-bar {
       display: flex;
       justify-content: space-between;
@@ -115,56 +105,18 @@
       gap: 10px;
       animation: fadeIn 0.5s ease-out 0.2s both;
     }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-    .score-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.95rem;
-    }
-    .score-item .icon {
-      font-size: 1.3rem;
-    }
-    .score-item .value {
-      font-weight: 700;
-      font-size: 1.1rem;
-    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .score-item { display: flex; align-items: center; gap: 8px; font-size: 0.95rem; }
+    .score-item .icon { font-size: 1.3rem; }
+    .score-item .value { font-weight: 700; font-size: 1.1rem; }
 
-    /* Progress bar */
-    .progress-wrap {
-      margin-bottom: 24px;
-      animation: fadeIn 0.5s ease-out 0.3s both;
-    }
-    .progress-text {
-      display: flex;
-      justify-content: space-between;
-      margin-bottom: 6px;
-      font-size: 0.85rem;
-      color: var(--text-dim);
-    }
-    .progress-bar {
-      height: 8px;
-      background: var(--bg3);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-    .progress-fill {
-      height: 100%;
-      background: linear-gradient(90deg, var(--primary), var(--success-light));
-      border-radius: 4px;
-      transition: width 0.5s ease;
-      width: 0%;
-    }
+    .progress-wrap { margin-bottom: 24px; animation: fadeIn 0.5s ease-out 0.3s both; }
+    .progress-text { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 0.85rem; color: var(--text-dim); }
+    .progress-bar { height: 8px; background: var(--bg3); border-radius: 4px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--primary), var(--success-light)); border-radius: 4px; transition: width 0.5s ease; width: 0%; }
 
-    /* Game area */
-    .game-area {
-      animation: fadeIn 0.5s ease-out 0.4s both;
-    }
+    .game-area { animation: fadeIn 0.5s ease-out 0.4s both; }
 
-    /* Signal card */
     .signal-card {
       background: var(--card);
       border: 1px solid var(--card-border);
@@ -172,14 +124,8 @@
       padding: 30px 20px;
       text-align: center;
       margin-bottom: 24px;
-      transition: all 0.3s ease;
     }
-    .signal-card h2 {
-      font-size: 1rem;
-      color: var(--text-dim);
-      margin-bottom: 16px;
-      font-weight: 400;
-    }
+    .signal-card h2 { font-size: 1rem; color: var(--text-dim); margin-bottom: 16px; font-weight: 400; }
     .signal-card .signal-type {
       display: inline-block;
       padding: 4px 14px;
@@ -191,21 +137,23 @@
     .type-reglamentaria { background: rgba(198,40,40,0.2); color: #ef5350; border: 1px solid rgba(198,40,40,0.3); }
     .type-preventiva { background: rgba(245,127,23,0.2); color: #ffb74d; border: 1px solid rgba(245,127,23,0.3); }
     .type-informativa { background: rgba(21,101,192,0.2); color: #64b5f6; border: 1px solid rgba(21,101,192,0.3); }
+    .type-transitoria { background: rgba(245,124,0,0.2); color: #ffb74d; border: 1px solid rgba(245,124,0,0.3); }
 
-    .signal-svg-wrap {
+    .signal-img-wrap {
       display: inline-block;
       animation: popIn 0.4s ease-out;
     }
-    @keyframes popIn {
-      from { opacity: 0; transform: scale(0.5); }
-      to { opacity: 1; transform: scale(1); }
+    @keyframes popIn { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+    .signal-img-wrap img {
+      max-width: 180px;
+      max-height: 180px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.05);
+      padding: 8px;
     }
 
-    /* Options */
-    .options-grid {
-      display: grid;
-      gap: 12px;
-    }
+    .options-grid { display: grid; gap: 12px; }
     .option-btn {
       display: block;
       width: 100%;
@@ -225,9 +173,7 @@
       background: rgba(30, 136, 229, 0.1);
       transform: translateX(6px);
     }
-    .option-btn:active:not(:disabled) {
-      transform: translateX(6px) scale(0.98);
-    }
+    .option-btn:active:not(:disabled) { transform: translateX(6px) scale(0.98); }
     .option-btn.correct {
       border-color: var(--success-light);
       background: rgba(46, 125, 50, 0.2);
@@ -249,12 +195,8 @@
       60% { transform: translateX(-4px); }
       80% { transform: translateX(4px); }
     }
-    .option-btn:disabled {
-      cursor: default;
-      opacity: 0.6;
-    }
+    .option-btn:disabled { cursor: default; opacity: 0.6; }
 
-    /* Feedback */
     .feedback {
       margin-top: 16px;
       padding: 16px 20px;
@@ -264,26 +206,11 @@
       animation: slideUp 0.3s ease-out;
       display: none;
     }
-    @keyframes slideUp {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     .feedback.show { display: block; }
-    .feedback.correct {
-      background: rgba(46,125,50,0.15);
-      border: 1px solid rgba(46,125,50,0.3);
-      color: #81c784;
-    }
-    .feedback.wrong {
-      background: rgba(198,40,40,0.15);
-      border: 1px solid rgba(198,40,40,0.3);
-      color: #ef9a9a;
-    }
-    .feedback strong {
-      display: block;
-      margin-bottom: 4px;
-      font-size: 1rem;
-    }
+    .feedback.correct { background: rgba(46,125,50,0.15); border: 1px solid rgba(46,125,50,0.3); color: #81c784; }
+    .feedback.wrong { background: rgba(198,40,40,0.15); border: 1px solid rgba(198,40,40,0.3); color: #ef9a9a; }
+    .feedback strong { display: block; margin-bottom: 4px; font-size: 1rem; }
 
     .next-btn {
       display: none;
@@ -298,13 +225,9 @@
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .next-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 4px 15px rgba(21,101,192,0.4);
-    }
+    .next-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(21,101,192,0.4); }
     .next-btn.show { display: block; }
 
-    /* Results screen */
     .results {
       display: none;
       text-align: center;
@@ -315,10 +238,7 @@
       animation: fadeIn 0.6s ease-out;
     }
     .results.show { display: block; }
-    .results h2 {
-      font-size: 1.6rem;
-      margin-bottom: 8px;
-    }
+    .results h2 { font-size: 1.6rem; margin-bottom: 8px; }
     .results .big-score {
       font-size: 3.5rem;
       font-weight: 800;
@@ -328,44 +248,16 @@
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .results .stars {
-      font-size: 2.5rem;
-      margin-bottom: 16px;
-      animation: popIn 0.5s ease-out 0.3s both;
-    }
-    .results .message {
-      font-size: 1.1rem;
-      color: var(--text-dim);
-      margin-bottom: 24px;
-      line-height: 1.5;
-    }
-    .results .stats {
-      display: flex;
-      justify-content: center;
-      gap: 30px;
-      margin-bottom: 30px;
-      flex-wrap: wrap;
-    }
-    .results .stat {
-      text-align: center;
-    }
-    .results .stat .num {
-      font-size: 2rem;
-      font-weight: 700;
-    }
-    .results .stat .label {
-      font-size: 0.85rem;
-      color: var(--text-dim);
-    }
+    .results .stars { font-size: 2.5rem; margin-bottom: 16px; animation: popIn 0.5s ease-out 0.3s both; }
+    .results .message { font-size: 1.1rem; color: var(--text-dim); margin-bottom: 24px; line-height: 1.5; }
+    .results .stats { display: flex; justify-content: center; gap: 30px; margin-bottom: 30px; flex-wrap: wrap; }
+    .results .stat { text-align: center; }
+    .results .stat .num { font-size: 2rem; font-weight: 700; }
+    .results .stat .label { font-size: 0.85rem; color: var(--text-dim); }
     .stat .num.green { color: #66bb6a; }
     .stat .num.red { color: #ef5350; }
 
-    .btn-row {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
+    .btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     .btn {
       padding: 12px 28px;
       border: none;
@@ -376,20 +268,10 @@
       transition: all 0.2s ease;
     }
     .btn:hover { transform: translateY(-2px); }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--primary), var(--primary-light));
-      color: white;
-    }
-    .btn-success {
-      background: linear-gradient(135deg, var(--success), var(--success-light));
-      color: white;
-    }
-    .btn-share {
-      background: linear-gradient(135deg, #25d366, #128c7e);
-      color: white;
-    }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: white; }
+    .btn-success { background: linear-gradient(135deg, var(--success), var(--success-light)); color: white; }
+    .btn-share { background: linear-gradient(135deg, #25d366, #128c7e); color: white; }
 
-    /* Screenshot-friendly result card */
     .screenshot-card {
       display: none;
       background: linear-gradient(135deg, #0f172a, #1e293b);
@@ -401,47 +283,15 @@
       text-align: center;
     }
     .screenshot-card.show { display: block; }
-    .screenshot-card h3 {
-      font-size: 1.2rem;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }
-    .screenshot-card .sc-subtitle {
-      font-size: 0.85rem;
-      color: var(--text-dim);
-      margin-bottom: 16px;
-    }
-    .screenshot-card .sc-score {
-      font-size: 3rem;
-      font-weight: 800;
-      color: white;
-    }
-    .screenshot-card .sc-label {
-      font-size: 0.9rem;
-      color: var(--text-dim);
-    }
-    .screenshot-card .sc-stars {
-      font-size: 2rem;
-      margin: 10px 0;
-    }
-    .screenshot-card .sc-detail {
-      font-size: 0.85rem;
-      color: #94a3b8;
-      margin-top: 12px;
-    }
-    .screenshot-card .sc-name {
-      margin-top: 16px;
-      padding-top: 12px;
-      border-top: 1px solid rgba(255,255,255,0.1);
-      font-size: 1rem;
-      font-weight: 600;
-    }
+    .screenshot-card h3 { font-size: 1.2rem; color: var(--gold); margin-bottom: 4px; }
+    .screenshot-card .sc-subtitle { font-size: 0.85rem; color: var(--text-dim); margin-bottom: 16px; }
+    .screenshot-card .sc-score { font-size: 3rem; font-weight: 800; color: white; }
+    .screenshot-card .sc-label { font-size: 0.9rem; color: var(--text-dim); }
+    .screenshot-card .sc-stars { font-size: 2rem; margin: 10px 0; }
+    .screenshot-card .sc-detail { font-size: 0.85rem; color: #94a3b8; margin-top: 12px; }
+    .screenshot-card .sc-name { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 1rem; font-weight: 600; }
 
-    /* Name input */
-    .name-input-wrap {
-      margin: 16px auto;
-      max-width: 300px;
-    }
+    .name-input-wrap { margin: 16px auto; max-width: 300px; }
     .name-input-wrap input {
       width: 100%;
       padding: 10px 16px;
@@ -453,14 +303,8 @@
       text-align: center;
     }
     .name-input-wrap input::placeholder { color: #64748b; }
-    .name-input-wrap label {
-      display: block;
-      margin-bottom: 6px;
-      font-size: 0.85rem;
-      color: var(--text-dim);
-    }
+    .name-input-wrap label { display: block; margin-bottom: 6px; font-size: 0.85rem; color: var(--text-dim); }
 
-    /* Welcome screen */
     .welcome {
       text-align: center;
       padding: 40px 20px;
@@ -469,15 +313,8 @@
       border-radius: var(--radius);
       animation: fadeIn 0.6s ease;
     }
-    .welcome h2 {
-      font-size: 1.5rem;
-      margin-bottom: 16px;
-    }
-    .welcome p {
-      color: var(--text-dim);
-      margin-bottom: 8px;
-      line-height: 1.6;
-    }
+    .welcome h2 { font-size: 1.5rem; margin-bottom: 16px; }
+    .welcome p { color: var(--text-dim); margin-bottom: 8px; line-height: 1.6; }
     .welcome .rules {
       text-align: left;
       max-width: 420px;
@@ -487,22 +324,23 @@
       border-radius: 12px;
       border: 1px solid var(--card-border);
     }
-    .welcome .rules li {
-      margin-bottom: 10px;
-      padding-left: 8px;
-      color: var(--text-dim);
-      font-size: 0.95rem;
-    }
-    .welcome .start-btn {
-      margin-top: 24px;
-      padding: 14px 48px;
-      font-size: 1.15rem;
-    }
+    .welcome .rules li { margin-bottom: 10px; padding-left: 8px; color: var(--text-dim); font-size: 0.95rem; }
+    .welcome .start-btn { margin-top: 24px; padding: 14px 48px; font-size: 1.15rem; }
 
-    /* Responsive */
+    .loading-spinner {
+      display: inline-block;
+      width: 40px; height: 40px;
+      border: 4px solid rgba(255,255,255,0.1);
+      border-top-color: var(--primary-light);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin: 20px auto;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
     @media (max-width: 600px) {
       .header h1 { font-size: 1.4rem; }
-      .signal-svg-wrap svg { width: 120px; height: 120px; }
+      .signal-img-wrap img { max-width: 140px; max-height: 140px; }
       .results .big-score { font-size: 2.5rem; }
       .container { padding: 12px 10px; }
     }
@@ -524,7 +362,7 @@
     <h2>Bienvenido al Juego de Seguridad Vial</h2>
     <p>Pon a prueba tu conocimiento sobre señales de tránsito colombianas.</p>
     <ul class="rules">
-      <li>Se te mostrará una señal de tránsito y 4 opciones.</li>
+      <li>Se te mostrará una señal de tránsito real y 4 opciones.</li>
       <li>Selecciona el significado correcto de cada señal.</li>
       <li>Si te equivocas, te enseñaremos la respuesta correcta.</li>
       <li>Respuesta correcta: <strong style="color:#66bb6a">+10 puntos</strong></li>
@@ -558,7 +396,7 @@
       <div class="signal-card">
         <h2>¿Qué significa esta señal?</h2>
         <div id="signalType" class="signal-type"></div>
-        <div class="signal-svg-wrap" id="signalDisplay"></div>
+        <div class="signal-img-wrap" id="signalDisplay"></div>
       </div>
 
       <div class="options-grid" id="optionsGrid"></div>
@@ -603,271 +441,305 @@
       <button class="btn btn-primary" onclick="restartGame()">Jugar de Nuevo</button>
       <button class="btn btn-share" onclick="shareWhatsApp()">Compartir por WhatsApp</button>
     </div>
-    <p style="margin-top:16px; font-size:0.85rem; color:var(--text-dim);">Toma un pantallazo de tu puntaje arriba y compártelo.</p>
+    <p style="margin-top:16px; font-size:0.85rem; color:var(--text-dim);">Toma un pantallazo de tu puntaje y compártelo.</p>
   </div>
 </div>
 
 <script>
 // ==================== SIGNAL DATABASE ====================
-// Colombian traffic signs per Resolución 1885 de 2015
+// Colombian traffic signs - Resolución 1885 de 2015
+const IMG_BASE_R = "https://practicatest.co/static/img/co/temario/senales_reglamentarias/";
+const IMG_BASE_P = "https://practicatest.co/static/img/co/temario/senales_preventivas/";
+const IMG_BASE_I = "https://practicatest.co/static/img/co/temario/senales_informativas/";
+const IMG_BASE_T = "https://practicatest.co/static/img/co/temario/senales_transitorias/";
+
 const ALL_SIGNALS = [
-  // --- REGLAMENTARIAS (fondo blanco, borde rojo, círculo) ---
+  // ===== REGLAMENTARIAS =====
   {
-    id: "SR-01",
-    name: "Pare",
-    type: "Reglamentaria",
+    id: "SR-01", name: "Pare", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr01_pare.png",
     meaning: "Pare: Deténgase completamente antes de continuar",
-    explanation: "Esta señal obliga al conductor a detener completamente el vehículo. Se ubica en intersecciones donde es necesario ceder el paso. Es la única señal octagonal.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,5 135,30 155,80 135,130 80,155 25,130 5,80 25,30" fill="#cc0000" stroke="#fff" stroke-width="4"/>
-      <text x="80" y="90" text-anchor="middle" fill="white" font-size="38" font-weight="bold" font-family="Arial">PARE</text>
-    </svg>`
+    explanation: "Señal octagonal roja. Obliga al conductor a detener completamente el vehículo antes de la línea de pare. Es la única señal con forma de octágono."
   },
   {
-    id: "SR-02",
-    name: "Ceda el Paso",
-    type: "Reglamentaria",
+    id: "SR-02", name: "Ceda el Paso", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr02_ceda_el_paso.png",
     meaning: "Ceda el paso: Permita pasar primero a los vehículos de la vía principal",
-    explanation: "Esta señal de triángulo invertido indica que debe reducir la velocidad y ceder el paso a los vehículos que circulan por la vía a la que se va a incorporar.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,150 5,15 155,15" fill="white" stroke="#cc0000" stroke-width="6" transform="rotate(180 80 80)"/>
-      <text x="80" y="95" text-anchor="middle" fill="#cc0000" font-size="13" font-weight="bold" font-family="Arial">CEDA</text>
-      <text x="80" y="112" text-anchor="middle" fill="#cc0000" font-size="13" font-weight="bold" font-family="Arial">EL PASO</text>
-    </svg>`
+    explanation: "Triángulo invertido con borde rojo. Indica que debe reducir la velocidad y ceder el paso a los vehículos que circulan por la vía principal."
   },
   {
-    id: "SR-30",
-    name: "Velocidad Máxima 30 km/h",
-    type: "Reglamentaria",
-    meaning: "Velocidad máxima permitida: 30 km/h en zona escolar o residencial",
-    explanation: "Señal circular con borde rojo que indica la velocidad máxima permitida. En zonas escolares y residenciales de Colombia el límite es de 30 km/h según la Ley 1239 de 2008.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <circle cx="80" cy="80" r="72" fill="white" stroke="#cc0000" stroke-width="8"/>
-      <text x="80" y="95" text-anchor="middle" fill="black" font-size="48" font-weight="bold" font-family="Arial">30</text>
-      <text x="80" y="120" text-anchor="middle" fill="#666" font-size="14" font-family="Arial">km/h</text>
-    </svg>`
+    id: "SR-03", name: "Siga de Frente", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr03_siga_de_frente.png",
+    meaning: "Siga de frente: Solo se permite continuar en línea recta",
+    explanation: "Señal circular con flecha hacia arriba. Indica que los vehículos solo pueden continuar de frente, sin girar a izquierda ni derecha."
   },
   {
-    id: "SR-26",
-    name: "Prohibido Adelantar",
-    type: "Reglamentaria",
-    meaning: "Prohibido adelantar: No sobrepase otros vehículos en esta vía",
-    explanation: "Esta señal prohíbe la maniobra de adelantamiento. Se instala en tramos de vía con poca visibilidad, curvas o donde sea peligroso sobrepasar.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <circle cx="80" cy="80" r="72" fill="white" stroke="#cc0000" stroke-width="8"/>
-      <rect x="38" y="60" width="30" height="45" rx="12" fill="#cc0000"/>
-      <rect x="78" y="55" width="30" height="45" rx="12" fill="black"/>
-      <line x1="22" y1="140" x2="138" y2="20" stroke="#cc0000" stroke-width="7"/>
-    </svg>`
+    id: "SR-04", name: "No Pase", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr04_no_pase.png",
+    meaning: "No pase: Prohibido el ingreso de vehículos por esta vía",
+    explanation: "Señal circular con franja horizontal blanca sobre fondo rojo. Prohíbe la entrada de cualquier vehículo en esa dirección. Indica contraflujo."
   },
   {
-    id: "SR-22",
-    name: "Prohibido Girar a la Izquierda",
-    type: "Reglamentaria",
+    id: "SR-06", name: "Prohibido Girar a la Izquierda", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr06_prohibido_girar_izquierda.png",
     meaning: "Prohibido girar a la izquierda en esta intersección",
-    explanation: "Señal circular con borde rojo y una flecha de giro a la izquierda tachada. Indica que en esa intersección no se permite el giro a la izquierda.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <circle cx="80" cy="80" r="72" fill="white" stroke="#cc0000" stroke-width="8"/>
-      <path d="M90,120 L90,65 Q90,45 70,45 L55,45" fill="none" stroke="black" stroke-width="8" stroke-linecap="round"/>
-      <polygon points="55,32 40,45 55,58" fill="black"/>
-      <line x1="22" y1="140" x2="138" y2="20" stroke="#cc0000" stroke-width="7"/>
-    </svg>`
+    explanation: "Señal circular con borde rojo y flecha de giro izquierdo tachada. Prohíbe el giro a la izquierda en esa intersección."
   },
   {
-    id: "SR-28",
-    name: "Prohibido Pitar",
-    type: "Reglamentaria",
+    id: "SR-08", name: "Prohibido Girar a la Derecha", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr08_prohibido_girar_derecha.png",
+    meaning: "Prohibido girar a la derecha en esta intersección",
+    explanation: "Señal circular con borde rojo y flecha de giro derecho tachada. Prohíbe el giro a la derecha en esa intersección."
+  },
+  {
+    id: "SR-10", name: "Prohibido Girar en U", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr10_prohibido_girar_en_u.png",
+    meaning: "Prohibido girar en U: No se permite el retorno",
+    explanation: "Señal que prohíbe la maniobra de giro en U (retorno). Se instala donde esta maniobra representa un peligro para el tránsito."
+  },
+  {
+    id: "SR-26", name: "Prohibido Adelantar", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr26_prohibido_adelantar.png",
+    meaning: "Prohibido adelantar: No sobrepase otros vehículos en esta vía",
+    explanation: "Señal que prohíbe la maniobra de adelantamiento. Se instala en tramos con poca visibilidad, curvas o donde sea peligroso sobrepasar."
+  },
+  {
+    id: "SR-28", name: "Prohibido Parquear", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr28_prohibido_parquear.png",
+    meaning: "Prohibido parquear o estacionar vehículos en esta zona",
+    explanation: "Señal circular con fondo azul y franja roja diagonal. Una sola franja prohíbe estacionar; la X prohíbe detenerse y estacionar."
+  },
+  {
+    id: "SR-29", name: "Prohibido Pitar", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr29_prohibido_pitar.png",
     meaning: "Prohibido usar la bocina o pito en esta zona",
-    explanation: "Indica que está prohibido el uso de bocina o claxon. Se ubica generalmente cerca de hospitales, centros de salud y zonas que requieren silencio.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <circle cx="80" cy="80" r="72" fill="white" stroke="#cc0000" stroke-width="8"/>
-      <path d="M55,65 L55,95 L75,95 L95,115 L95,45 L75,65 Z" fill="black"/>
-      <path d="M105,60 Q120,80 105,100" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
-      <line x1="22" y1="140" x2="138" y2="20" stroke="#cc0000" stroke-width="7"/>
-    </svg>`
+    explanation: "Prohíbe el uso de bocina o claxon. Se ubica generalmente cerca de hospitales, centros de salud y zonas que requieren silencio."
   },
   {
-    id: "SR-38",
-    name: "Prohibido Estacionar",
-    type: "Reglamentaria",
-    meaning: "Prohibido estacionar vehículos en esta zona",
-    explanation: "Señal circular con fondo azul y franja roja diagonal que prohíbe estacionar. Una sola franja indica prohibido estacionar, mientras que una X indica prohibido parar y estacionar.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <circle cx="80" cy="80" r="72" fill="#1565c0" stroke="#cc0000" stroke-width="8"/>
-      <line x1="25" y1="135" x2="135" y2="25" stroke="#cc0000" stroke-width="10"/>
-      <text x="80" y="88" text-anchor="middle" fill="white" font-size="32" font-weight="bold" font-family="Arial">E</text>
-    </svg>`
+    id: "SR-30", name: "Velocidad Máxima", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr30_velocidad_maxima.png",
+    meaning: "Velocidad máxima permitida: No exceda el límite indicado",
+    explanation: "Señal circular con borde rojo que indica la velocidad máxima permitida en km/h. Exceder este límite es una infracción de tránsito."
   },
   {
-    id: "SR-10",
-    name: "Solo Bicicletas",
-    type: "Reglamentaria",
-    meaning: "Vía exclusiva para bicicletas (cicloruta)",
-    explanation: "Señal circular con fondo blanco que indica una vía o carril de uso exclusivo para bicicletas. Los demás vehículos no pueden circular por allí.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <circle cx="80" cy="80" r="72" fill="white" stroke="#1565c0" stroke-width="8"/>
-      <circle cx="55" cy="100" r="18" fill="none" stroke="#1565c0" stroke-width="4"/>
-      <circle cx="105" cy="100" r="18" fill="none" stroke="#1565c0" stroke-width="4"/>
-      <path d="M55,100 L70,60 L90,60 M75,75 L105,100 M75,75 L70,60" fill="none" stroke="#1565c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="90" cy="57" r="6" fill="#1565c0"/>
-    </svg>`
+    id: "SR-31", name: "Peso Máximo Permitido", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr31_peso_maximo_permitido.png",
+    meaning: "Peso máximo permitido: Vehículos que superen el peso no pueden circular",
+    explanation: "Indica el peso bruto máximo en toneladas permitido para circular por esa vía o puente. Protege la infraestructura vial."
+  },
+  {
+    id: "SR-32", name: "Altura Máxima Permitida", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr32_altura_maxima_permitida.png",
+    meaning: "Altura máxima permitida: Vehículos más altos no pueden pasar",
+    explanation: "Indica la altura máxima que puede tener un vehículo para circular por esa vía, túnel o paso elevado."
+  },
+  {
+    id: "SR-37", name: "Ciclorruta", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr37_ciclorruta.png",
+    meaning: "Ciclorruta: Vía exclusiva para bicicletas",
+    explanation: "Señal que indica una vía o carril de uso exclusivo para bicicletas. Los demás vehículos no pueden circular por allí."
+  },
+  {
+    id: "SR-36", name: "Retén", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr36_reten.png",
+    meaning: "Retén: Punto de control de autoridades adelante",
+    explanation: "Indica la presencia de un retén o puesto de control de las autoridades de tránsito o policiales. El conductor debe detenerse."
+  },
+  {
+    id: "SR-20", name: "Circulación Prohibida Peatones", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr20_circulacion_prohibida_peatones.png",
+    meaning: "Prohibido el tránsito de peatones por esta vía",
+    explanation: "Prohíbe el paso de peatones por esa vía. Se instala en autopistas, vías rápidas y otros lugares donde los peatones no deben transitar."
+  },
+  {
+    id: "SR-35", name: "Circulación con Luces Bajas", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr35_circulacion_luces_bajas.png",
+    meaning: "Obligatorio circular con luces bajas encendidas",
+    explanation: "Indica que todos los vehículos deben encender las luces bajas al circular por ese tramo de vía, incluso de día. Común en túneles y zonas de niebla."
+  },
+  {
+    id: "SR-38", name: "Sentido Único", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr38_sentido_unico.png",
+    meaning: "Sentido único de circulación: Solo se transita en una dirección",
+    explanation: "Indica que la vía es de un solo sentido de circulación. Todos los vehículos deben circular en la dirección indicada por la flecha."
+  },
+  {
+    id: "SR-11", name: "Doble Vía", type: "Reglamentaria",
+    img: IMG_BASE_R + "sr11_doble_via.png",
+    meaning: "Doble vía: La vía tiene tránsito en ambos sentidos",
+    explanation: "Indica que la vía permite la circulación en ambos sentidos. Los conductores deben mantenerse en su carril correspondiente."
   },
 
-  // --- PREVENTIVAS (fondo amarillo, forma de rombo) ---
+  // ===== PREVENTIVAS =====
   {
-    id: "SP-46",
-    name: "Curva Peligrosa a la Derecha",
-    type: "Preventiva",
+    id: "SP-01", name: "Curva Peligrosa Izquierda", type: "Preventiva",
+    img: IMG_BASE_P + "sp01_curva_peligrosa_izquierda.png",
+    meaning: "Curva peligrosa a la izquierda: Reduzca la velocidad",
+    explanation: "Rombo amarillo que advierte sobre una curva pronunciada a la izquierda. El conductor debe reducir la velocidad antes de la curva."
+  },
+  {
+    id: "SP-02", name: "Curva Peligrosa Derecha", type: "Preventiva",
+    img: IMG_BASE_P + "sp02_curva_peligrosa_derecha.png",
     meaning: "Curva peligrosa a la derecha: Reduzca la velocidad",
-    explanation: "Señal en forma de rombo amarillo que advierte sobre una curva pronunciada a la derecha. El conductor debe reducir la velocidad antes de llegar a la curva.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <path d="M60,110 L60,60 Q60,45 80,45 Q100,45 100,65 L100,80" fill="none" stroke="black" stroke-width="8" stroke-linecap="round"/>
-      <polygon points="88,82 100,100 112,82" fill="black"/>
-    </svg>`
+    explanation: "Rombo amarillo que advierte sobre una curva pronunciada a la derecha. El conductor debe reducir la velocidad antes de la curva."
   },
   {
-    id: "SP-23",
-    name: "Zona Escolar",
-    type: "Preventiva",
-    meaning: "Zona escolar: Precaución, presencia de niños",
-    explanation: "Advierte la proximidad de una zona escolar. El conductor debe extremar precauciones, reducir velocidad a máximo 30 km/h y estar atento a la presencia de niños.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <circle cx="65" cy="52" r="8" fill="black"/>
-      <line x1="65" y1="60" x2="65" y2="90" stroke="black" stroke-width="4"/>
-      <line x1="65" y1="90" x2="55" y2="115" stroke="black" stroke-width="4"/>
-      <line x1="65" y1="90" x2="75" y2="115" stroke="black" stroke-width="4"/>
-      <line x1="50" y1="73" x2="80" y2="73" stroke="black" stroke-width="4"/>
-      <circle cx="95" cy="58" r="7" fill="black"/>
-      <line x1="95" y1="65" x2="95" y2="90" stroke="black" stroke-width="3.5"/>
-      <line x1="95" y1="90" x2="87" y2="112" stroke="black" stroke-width="3.5"/>
-      <line x1="95" y1="90" x2="103" y2="112" stroke="black" stroke-width="3.5"/>
-      <line x1="82" y1="77" x2="108" y2="77" stroke="black" stroke-width="3.5"/>
-    </svg>`
-  },
-  {
-    id: "SP-33",
-    name: "Resalto",
-    type: "Preventiva",
-    meaning: "Resalto o policía acostado: Reduzca la velocidad",
-    explanation: "Advierte la presencia de un resalto (policía acostado) en la vía. El conductor debe reducir la velocidad significativamente para evitar daños al vehículo y garantizar seguridad.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <path d="M35,105 Q80,50 125,105" fill="none" stroke="black" stroke-width="6" stroke-linecap="round"/>
-      <line x1="35" y1="105" x2="125" y2="105" stroke="black" stroke-width="4"/>
-    </svg>`
-  },
-  {
-    id: "SP-02",
-    name: "Intersección",
-    type: "Preventiva",
+    id: "SP-11", name: "Intersección de Vías", type: "Preventiva",
+    img: IMG_BASE_P + "sp11_interseccion_vias.png",
     meaning: "Intersección de vías: Precaución al cruzar",
-    explanation: "Señal preventiva que advierte sobre un cruce de vías próximo. El conductor debe estar atento al tránsito que se incorpora o cruza desde otras direcciones.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <line x1="80" y1="40" x2="80" y2="120" stroke="black" stroke-width="8" stroke-linecap="round"/>
-      <line x1="50" y1="80" x2="110" y2="80" stroke="black" stroke-width="8" stroke-linecap="round"/>
-    </svg>`
+    explanation: "Advierte sobre un cruce de vías próximo. El conductor debe estar atento al tránsito que se incorpora desde otras direcciones."
   },
   {
-    id: "SP-40",
-    name: "Paso de Peatones",
-    type: "Preventiva",
-    meaning: "Paso de peatones: Precaución, cruce peatonal adelante",
-    explanation: "Indica la proximidad de un paso o cruce peatonal. El conductor debe reducir la velocidad y estar preparado para detenerse y dar prioridad a los peatones.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <circle cx="75" cy="48" r="8" fill="black"/>
-      <path d="M75,56 L75,88" stroke="black" stroke-width="5"/>
-      <path d="M75,88 L62,115" stroke="black" stroke-width="5" stroke-linecap="round"/>
-      <path d="M75,88 L88,115" stroke="black" stroke-width="5" stroke-linecap="round"/>
-      <path d="M60,70 L90,70" stroke="black" stroke-width="5" stroke-linecap="round"/>
-      <line x1="90" y1="50" x2="90" y2="115" stroke="black" stroke-width="3"/>
-      <line x1="90" y1="50" x2="105" y2="50" stroke="black" stroke-width="3"/>
-      <line x1="90" y1="70" x2="105" y2="70" stroke="black" stroke-width="3"/>
-      <line x1="90" y1="90" x2="105" y2="90" stroke="black" stroke-width="3"/>
-      <line x1="90" y1="115" x2="105" y2="115" stroke="black" stroke-width="3"/>
-    </svg>`
+    id: "SP-20", name: "Glorieta", type: "Preventiva",
+    img: IMG_BASE_P + "sp20_glorieta.png",
+    meaning: "Glorieta: Intersección circular adelante",
+    explanation: "Indica la proximidad de una glorieta o rotonda. Los vehículos que están dentro de la glorieta tienen prioridad de paso."
   },
   {
-    id: "SP-50",
-    name: "Pendiente Peligrosa (Descenso)",
-    type: "Preventiva",
+    id: "SP-23", name: "Semáforo", type: "Preventiva",
+    img: IMG_BASE_P + "sp23_semaforo.png",
+    meaning: "Semáforo: Intersección con semáforo adelante",
+    explanation: "Advierte que más adelante hay un semáforo. El conductor debe prepararse para detenerse si la luz está en rojo o amarillo."
+  },
+  {
+    id: "SP-25", name: "Resalto", type: "Preventiva",
+    img: IMG_BASE_P + "sp25_resalto.png",
+    meaning: "Resalto o policía acostado: Reduzca la velocidad",
+    explanation: "Advierte la presencia de un resalto (policía acostado) en la vía. Se debe reducir la velocidad significativamente."
+  },
+  {
+    id: "SP-27", name: "Descenso Peligroso", type: "Preventiva",
+    img: IMG_BASE_P + "sp27_descenso_peligroso.png",
     meaning: "Descenso peligroso: Pendiente pronunciada adelante",
-    explanation: "Advierte sobre un descenso pronunciado. Se debe usar freno de motor, reducir la velocidad y evitar el uso continuo de frenos para no recalentarlos.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <line x1="40" y1="55" x2="120" y2="105" stroke="black" stroke-width="7" stroke-linecap="round"/>
-      <rect x="85" y="70" width="22" height="16" rx="4" fill="black" transform="rotate(22 96 78)"/>
-      <circle cx="87" cy="92" r="5" fill="black"/>
-      <circle cx="110" cy="100" r="5" fill="black"/>
-      <text x="50" y="115" fill="black" font-size="22" font-weight="bold" font-family="Arial">%</text>
-    </svg>`
+    explanation: "Advierte sobre un descenso pronunciado. Se debe usar freno de motor y reducir velocidad para no recalentar los frenos."
   },
   {
-    id: "SP-07",
-    name: "Doble Curva (Izq-Der)",
-    type: "Preventiva",
-    meaning: "Doble curva: Primero a la izquierda, luego a la derecha",
-    explanation: "Señal que advierte sobre dos curvas sucesivas en sentidos contrarios (primero izquierda, luego derecha). Se debe reducir la velocidad y mantener concentración.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <polygon points="80,8 152,80 80,152 8,80" fill="#ffcc00" stroke="black" stroke-width="3"/>
-      <path d="M70,115 Q50,85 70,70 Q90,55 70,40" fill="none" stroke="black" stroke-width="8" stroke-linecap="round"/>
-      <polygon points="60,40 70,25 80,40" fill="black"/>
-    </svg>`
+    id: "SP-39", name: "Circulación en Dos Sentidos", type: "Preventiva",
+    img: IMG_BASE_P + "sp39_circulacion_dos_sentidos.png",
+    meaning: "Circulación en dos sentidos: La vía cambia a doble sentido",
+    explanation: "Advierte que la vía pasa de un solo sentido a tener tránsito en ambos sentidos. Se debe extremar la precaución."
+  },
+  {
+    id: "SP-42", name: "Zona de Derrumbe", type: "Preventiva",
+    img: IMG_BASE_P + "sp42_zona_derrumbe.png",
+    meaning: "Zona de derrumbe: Riesgo de caída de rocas o tierra",
+    explanation: "Advierte sobre una zona con riesgo de derrumbes o deslizamientos. Se debe circular con precaución y no detenerse en el área."
+  },
+  {
+    id: "SP-44", name: "Superficie Deslizante", type: "Preventiva",
+    img: IMG_BASE_P + "sp44_superficie_deslizante.png",
+    meaning: "Superficie deslizante: La vía puede estar resbalosa",
+    explanation: "Advierte que la superficie de la vía puede ser resbaladiza, especialmente en condiciones de lluvia. Reduzca velocidad."
+  },
+  {
+    id: "SP-46", name: "Peatones en la Vía", type: "Preventiva",
+    img: IMG_BASE_P + "sp46_peatones_via.png",
+    meaning: "Peatones en la vía: Precaución, tránsito de peatones",
+    explanation: "Indica la proximidad de una zona con presencia frecuente de peatones. Se debe reducir la velocidad y estar preparado para detenerse."
+  },
+  {
+    id: "SP-47", name: "Zona Escolar", type: "Preventiva",
+    img: IMG_BASE_P + "sp47_zona_escolar.png",
+    meaning: "Zona escolar: Precaución, presencia de niños",
+    explanation: "Advierte la proximidad de una zona escolar. Se debe reducir velocidad a máximo 30 km/h y estar atento a la presencia de niños."
+  },
+  {
+    id: "SP-49", name: "Animales en la Vía", type: "Preventiva",
+    img: IMG_BASE_P + "sp49_animales_via.png",
+    meaning: "Animales en la vía: Precaución, posible cruce de animales",
+    explanation: "Advierte sobre la posibilidad de encontrar animales cruzando o sobre la vía. Común en zonas rurales y ganaderas de Colombia."
+  },
+  {
+    id: "SP-37", name: "Túnel", type: "Preventiva",
+    img: IMG_BASE_P + "sp37_tunel.png",
+    meaning: "Túnel: Paso por túnel adelante, encienda luces",
+    explanation: "Indica la proximidad de un túnel. Se deben encender las luces del vehículo, no adelantar y mantener distancia de seguridad."
+  },
+  {
+    id: "SP-36", name: "Puente Angosto", type: "Preventiva",
+    img: IMG_BASE_P + "sp36_puente_angosto.png",
+    meaning: "Puente angosto: La vía se estrecha en un puente adelante",
+    explanation: "Advierte sobre un puente con ancho reducido. Se debe reducir la velocidad y ceder el paso si el puente es de un solo carril."
+  },
+  {
+    id: "SP-29", name: "Prevención de Pare", type: "Preventiva",
+    img: IMG_BASE_P + "sp29_prevencion_de_pare.png",
+    meaning: "Prevención de pare: Señal de PARE más adelante",
+    explanation: "Advierte que más adelante encontrará una señal de PARE. Prepare la detención del vehículo con anticipación."
   },
 
-  // --- INFORMATIVAS (fondo azul o verde, rectangulares) ---
+  // ===== INFORMATIVAS =====
   {
-    id: "SI-05",
-    name: "Hospital",
-    type: "Informativa",
-    meaning: "Hospital cercano: Centro de atención médica próximo",
-    explanation: "Señal informativa de servicios que indica la proximidad de un hospital o centro de atención médica. Útil en caso de emergencia para ubicar asistencia médica.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <rect x="10" y="25" width="140" height="110" rx="12" fill="#1565c0" stroke="white" stroke-width="4"/>
-      <rect x="65" y="48" width="30" height="64" rx="2" fill="white"/>
-      <rect x="48" y="65" width="64" height="30" rx="2" fill="white"/>
-    </svg>`
-  },
-  {
-    id: "SI-07",
-    name: "Gasolina",
-    type: "Informativa",
-    meaning: "Estación de servicio de gasolina cercana",
-    explanation: "Indica la proximidad de una estación de servicio o bomba de gasolina. Es una señal informativa de servicios que ayuda al conductor a planificar su abastecimiento de combustible.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <rect x="10" y="25" width="140" height="110" rx="12" fill="#1565c0" stroke="white" stroke-width="4"/>
-      <rect x="42" y="50" width="40" height="60" rx="3" fill="white"/>
-      <rect x="48" y="56" width="28" height="16" rx="2" fill="#1565c0"/>
-      <path d="M92,55 L105,55 L110,65 L110,95 L105,95 L105,70 L98,70 L98,90" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
-      <circle cx="107" cy="60" r="4" fill="white"/>
-    </svg>`
-  },
-  {
-    id: "SI-27",
-    name: "Zona de Parqueo",
-    type: "Informativa",
+    id: "SI-07", name: "Sitio de Parqueo", type: "Informativa",
+    img: IMG_BASE_I + "si07_sitio_parqueo.png",
     meaning: "Zona de parqueo o estacionamiento permitido",
-    explanation: "Señal informativa que indica la existencia de una zona donde se permite estacionar vehículos. La P blanca sobre fondo azul es reconocida internacionalmente.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <rect x="10" y="25" width="140" height="110" rx="12" fill="#1565c0" stroke="white" stroke-width="4"/>
-      <text x="80" y="100" text-anchor="middle" fill="white" font-size="65" font-weight="bold" font-family="Arial">P</text>
-    </svg>`
+    explanation: "Señal informativa con P blanca sobre fondo azul. Indica una zona donde se permite estacionar vehículos."
   },
   {
-    id: "SI-24",
-    name: "Restaurante",
-    type: "Informativa",
-    meaning: "Restaurante o zona de alimentación cercana",
-    explanation: "Señal que indica la proximidad de un restaurante o establecimiento de comida. Forma parte de las señales informativas de servicios para el viajero.",
-    svg: `<svg viewBox="0 0 160 160" width="150" height="150">
-      <rect x="10" y="25" width="140" height="110" rx="12" fill="#1565c0" stroke="white" stroke-width="4"/>
-      <line x1="60" y1="48" x2="60" y2="112" stroke="white" stroke-width="5" stroke-linecap="round"/>
-      <path d="M80,48 L80,72 Q80,85 90,85 L90,112" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
-      <path d="M100,48 Q100,72 90,72" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
-    </svg>`
+    id: "SI-14", name: "Aeropuerto", type: "Informativa",
+    img: IMG_BASE_I + "si14_aeropuerto.png",
+    meaning: "Aeropuerto: Instalación aeroportuaria cercana",
+    explanation: "Indica la proximidad o dirección hacia un aeropuerto. Forma parte de las señales informativas de servicios."
+  },
+  {
+    id: "SI-15", name: "Hospedaje", type: "Informativa",
+    img: IMG_BASE_I + "si15_hospedaje.png",
+    meaning: "Hospedaje: Hotel o alojamiento cercano",
+    explanation: "Indica la proximidad de un hotel, hostal o establecimiento de alojamiento. Útil para viajeros en carretera."
+  },
+  {
+    id: "SI-16", name: "Primeros Auxilios", type: "Informativa",
+    img: IMG_BASE_I + "si16_primeros_auxilios.png",
+    meaning: "Primeros auxilios: Centro de atención médica cercano",
+    explanation: "Señal informativa que indica la proximidad de un hospital o centro de primeros auxilios. Importante en caso de emergencia."
+  },
+  {
+    id: "SI-18", name: "Restaurante", type: "Informativa",
+    img: IMG_BASE_I + "si18_restaurante.png",
+    meaning: "Restaurante: Zona de alimentación cercana",
+    explanation: "Indica la proximidad de un restaurante o establecimiento de comida. Forma parte de las señales informativas de servicios para el viajero."
+  },
+  {
+    id: "SI-19", name: "Teléfono", type: "Informativa",
+    img: IMG_BASE_I + "si19_telefono.png",
+    meaning: "Teléfono: Servicio telefónico disponible cerca",
+    explanation: "Señal que indica la presencia de un teléfono público o servicio de comunicación cercano."
+  },
+  {
+    id: "SI-21", name: "Taller", type: "Informativa",
+    img: IMG_BASE_I + "si21_taller.png",
+    meaning: "Taller mecánico: Servicio de reparación de vehículos cercano",
+    explanation: "Indica la proximidad de un taller mecánico para reparación de vehículos. Útil en caso de avería en carretera."
+  },
+  {
+    id: "SI-22", name: "Estación de Servicio", type: "Informativa",
+    img: IMG_BASE_I + "si22_estacion_de_servicio.png",
+    meaning: "Estación de servicio: Gasolinera o bomba de gasolina cercana",
+    explanation: "Indica la proximidad de una estación de servicio para abastecimiento de combustible."
+  },
+  {
+    id: "SI-23", name: "Montallantas", type: "Informativa",
+    img: IMG_BASE_I + "si23_montallantas.png",
+    meaning: "Montallantas: Servicio de reparación de llantas cercano",
+    explanation: "Indica la proximidad de un montallantas. Señal muy útil en carreteras colombianas en caso de pinchazo."
+  },
+  {
+    id: "SI-24", name: "Cruce Peatonal", type: "Informativa",
+    img: IMG_BASE_I + "si24_cruce_peatonal.png",
+    meaning: "Cruce peatonal: Zona demarcada para paso de peatones",
+    explanation: "Señal informativa que indica la ubicación de un cruce peatonal. Los vehículos deben dar prioridad a los peatones en esta zona."
+  },
+  {
+    id: "SI-08", name: "Paradero de Buses", type: "Informativa",
+    img: IMG_BASE_I + "si08_paradero_buses.png",
+    meaning: "Paradero de buses: Zona de parada de transporte público",
+    explanation: "Indica la ubicación de un paradero autorizado para buses de transporte público. Los vehículos particulares no deben estacionar allí."
+  },
+  {
+    id: "SI-20", name: "Iglesia", type: "Informativa",
+    img: IMG_BASE_I + "si20_iglesia.png",
+    meaning: "Iglesia: Templo o lugar de culto religioso cercano",
+    explanation: "Indica la proximidad de una iglesia o templo. También puede indicar la necesidad de reducir velocidad y ruido en la zona."
   }
 ];
 
@@ -913,18 +785,11 @@ function shuffle(arr) {
 function generateQuestions() {
   const shuffled = shuffle(ALL_SIGNALS);
   const selected = shuffled.slice(0, TOTAL_QUESTIONS);
-
   return selected.map(signal => {
-    // Get 3 wrong options from other signals
     const others = ALL_SIGNALS.filter(s => s.id !== signal.id);
     const wrongOptions = shuffle(others).slice(0, 3).map(s => s.meaning);
     const options = shuffle([signal.meaning, ...wrongOptions]);
-
-    return {
-      signal,
-      options,
-      correctAnswer: signal.meaning
-    };
+    return { signal, options, correctAnswer: signal.meaning };
   });
 }
 
@@ -949,22 +814,35 @@ function showQuestion() {
   answered = false;
   const q = questions[currentQ];
 
-  // Update progress
   document.getElementById("qNum").textContent = currentQ + 1;
   const pct = Math.round((currentQ / questions.length) * 100);
   document.getElementById("progressFill").style.width = pct + "%";
   document.getElementById("pctText").textContent = pct + "%";
 
-  // Show signal type badge
   const typeEl = document.getElementById("signalType");
   typeEl.textContent = q.signal.type;
   typeEl.className = "signal-type type-" + q.signal.type.toLowerCase();
 
-  // Show SVG
+  // Show image
   const display = document.getElementById("signalDisplay");
-  display.innerHTML = q.signal.svg;
+  display.innerHTML = '<div class="loading-spinner"></div>';
+  const img = new Image();
+  img.onload = function() {
+    display.innerHTML = '';
+    img.alt = "Señal de tránsito: " + q.signal.name;
+    img.style.maxWidth = "180px";
+    img.style.maxHeight = "180px";
+    img.style.objectFit = "contain";
+    img.style.borderRadius = "8px";
+    img.style.background = "rgba(255,255,255,0.05)";
+    img.style.padding = "8px";
+    display.appendChild(img);
+  };
+  img.onerror = function() {
+    display.innerHTML = '<p style="color:var(--text-dim);padding:20px;">Señal: ' + q.signal.name + '<br><small>(Imagen no disponible)</small></p>';
+  };
+  img.src = q.signal.img;
 
-  // Show options
   const grid = document.getElementById("optionsGrid");
   grid.innerHTML = "";
   q.options.forEach((opt, i) => {
@@ -975,7 +853,6 @@ function showQuestion() {
     grid.appendChild(btn);
   });
 
-  // Hide feedback and next button
   document.getElementById("feedback").classList.remove("show");
   document.getElementById("feedback").classList.remove("correct", "wrong");
   document.getElementById("nextBtn").classList.remove("show");
@@ -989,7 +866,6 @@ function selectAnswer(btn, selected) {
   const isCorrect = selected === q.correctAnswer;
   const allBtns = document.querySelectorAll(".option-btn");
 
-  // Disable all buttons
   allBtns.forEach(b => {
     b.disabled = true;
     if (b.textContent.includes(q.correctAnswer)) {
@@ -1004,14 +880,14 @@ function selectAnswer(btn, selected) {
     correctCount++;
     btn.classList.add("correct");
     feedback.className = "feedback correct show";
-    feedback.innerHTML = `<strong>¡Correcto! ✅</strong>${q.signal.explanation}`;
+    feedback.innerHTML = '<strong>¡Correcto! ✅</strong>' + q.signal.explanation;
   } else {
     wrongCount++;
     btn.classList.add("wrong");
     feedback.className = "feedback wrong show";
-    feedback.innerHTML = `<strong>Incorrecto ❌</strong>
-      <p style="margin-top:8px;"><b>La respuesta correcta es:</b> ${q.correctAnswer}</p>
-      <p style="margin-top:6px;">${q.signal.explanation}</p>`;
+    feedback.innerHTML = '<strong>Incorrecto ❌</strong>' +
+      '<p style="margin-top:8px;"><b>La respuesta correcta es:</b> ' + q.correctAnswer + '</p>' +
+      '<p style="margin-top:6px;">' + q.signal.explanation + '</p>';
   }
 
   updateScoreBar();
@@ -1046,7 +922,6 @@ function showResults() {
   const pct = Math.round((correctCount / total) * 100);
   const maxScore = total * 10;
 
-  // Stars
   let stars = "";
   let msg = "";
   if (pct >= 90) { stars = "⭐⭐⭐⭐⭐"; msg = "¡Excelente! Eres un experto en seguridad vial."; }
@@ -1062,7 +937,6 @@ function showResults() {
   document.getElementById("finalWrong").textContent = wrongCount;
   document.getElementById("finalPct").textContent = pct + "%";
 
-  // Screenshot card
   const sc = document.getElementById("screenshotCard");
   sc.classList.add("show");
   document.getElementById("scStars").textContent = stars;
@@ -1083,11 +957,11 @@ function shareWhatsApp() {
   const total = questions.length;
   const pct = Math.round((correctCount / total) * 100);
   const maxScore = total * 10;
-  const text = `🚦 *Juego de Seguridad Vial*\n\n` +
-    `${playerName} obtuvo *${score}/${maxScore} puntos* (${pct}%)\n` +
-    `✅ ${correctCount} correctas | ❌ ${wrongCount} incorrectas\n\n` +
-    `¿Cuánto sabes tú sobre señales de tránsito?\n` +
-    `👉 Juega aquí: ${window.location.href}`;
+  const text = "🚦 *Juego de Seguridad Vial*\n\n" +
+    playerName + " obtuvo *" + score + "/" + maxScore + " puntos* (" + pct + "%)\n" +
+    "✅ " + correctCount + " correctas | ❌ " + wrongCount + " incorrectas\n\n" +
+    "¿Cuánto sabes tú sobre señales de tránsito?\n" +
+    "👉 Juega aquí: " + window.location.href;
 
   window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
 }
